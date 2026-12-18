@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local credentials and runtime data
+.env
+**/.env
+!**/.env.example
+*.db
+
+# Node build and dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Band agent credentials and runtime artifacts
+tom-jerry-agents/agent_config.yaml
+tom-jerry-agents/.venv/
+tom-jerry-agents/*.log
